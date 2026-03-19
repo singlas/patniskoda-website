@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+:root {
+  --color-skoda-green: #3a810d;
+  --color-skoda-green-dark: #2d6609;
+  --color-dark: #1a1a1a;
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-skoda-green: var(--color-skoda-green);
+  --color-skoda-green-dark: var(--color-skoda-green-dark);
+  --color-dark: var(--color-dark);
+  --font-sans: "Inter", sans-serif;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+}
+
+html {
+  scroll-behavior: smooth;
+}
